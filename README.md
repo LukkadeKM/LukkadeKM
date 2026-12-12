@@ -46,6 +46,5 @@ Nutanix AHV, Linux, VMware NSX, Grafana, Ansible, SQL Server installation, secur
 - 2024–2026: Software Engineer
 - 2023–2024: System Engineer
 
-Original workplace code is not published. Recreated demos are AI-assisted and require validation before use.
-
+Original workplace code is not published. 
 <!-- Add the live GitHub Pages URL after successful deployment. -->
